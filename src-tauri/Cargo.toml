@@ -32,7 +32,7 @@ thiserror = "2"
 # Slim feature sets: no PHC-string / RNG-generator APIs needed.
 argon2 = { version = "0.6", default-features = false, features = ["alloc"] }
 aes-gcm = { version = "0.11", default-features = false, features = ["aes", "alloc"] }
-base64 = "0.22"
+base64 = "0.23"
 getrandom = "0.4"
 zeroize = "1"
 
